@@ -6,7 +6,7 @@ I published [two AI agent skills](https://github.com/turboflexer/skills) for rev
 
 ## Published security advisories
 
-| Project | Advisory | What happened |
+| Project | Advisory | Vulnerability |
 | --- | --- | --- |
 | Indico | [GHSA-2f35-p64x-4w6w](https://github.com/indico/indico/security/advisories/GHSA-2f35-p64x-4w6w) | The Stripe plugin could mark an unpaid registration as paid. |
 | Indico | [GHSA-q2hv-q3qh-vhfp](https://github.com/indico/indico/security/advisories/GHSA-q2hv-q3qh-vhfp) | An event description could trigger cross-site scripting. |
